@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vikas Shukla - Insta Promotion</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+    body {
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+      max-width: 500px;
+      width: 90%;
+      text-align: center;
+      transform: perspective(1000px) rotateY(0deg);
+      transition: transform 0.5s;
+    }
+
+    .container:hover {
+      transform: perspective(1000px) rotateY(5deg);
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+      margin-bottom: 20px;
+    }
+
+    h1 { font-size: 2rem; color: #fff; margin-bottom: 10px; }
+    p { font-size: 1rem; color: #eee; margin-bottom: 15px; }
+
+    button {
+      background: linear-gradient(45deg, #ff4b2b, #ff416c);
+      border: none;
+      padding: 12px 20px;
+      color: white;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-bottom: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    button:hover { transform: scale(1.05); }
+
+    .about {
+      display: none;
+      text-align: left;
+      margin-top: 20px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #fff;
+      background: rgba(0,0,0,0.4);
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: inset 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    .insta-btn {
+      background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
+      text-decoration: none;
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 30px;
+      color: white;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    .insta-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://i.postimg.cc/bv4dcs6w/Whats-App-Image-2025-07-17-at-15-24-52-1dfa09e9.jpg" 
+         alt="Vikas Shukla" class="profile-img">
+    <h1>Welcome to Vikas Shukla’s Page</h1>
+    <p>Computer Teacher @ Hitech Computer Institute</p>
+    <button onclick="showAbout()">Click for More Information</button>
+
+    <div class="about" id="about">
+      <p><b>Name:</b> Vikas Shukla</p>
+      <p><b>Profession:</b> Computer Teacher at Hitech Computer Institute</p>
+      <p><b>Contact:</b> 7355752924</p>
+      <p><b>Email:</b> vikasshukla9699@gmail.com</p>
+      <p><b>Goal:</b> To guide students in computer education and inspire them for success.</p>
+    </div>
+
+    <br>
+    <a href="https://www.instagram.com/raja__hindustani7/" target="_blank" class="insta-btn">
+      📸 Follow me on Instagram
+    </a>
+  </div>
+
+  <script>
+    function showAbout() {
+      document.getElementById('about').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
